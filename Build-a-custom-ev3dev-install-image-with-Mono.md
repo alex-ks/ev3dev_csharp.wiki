@@ -88,7 +88,7 @@ sudo apt install brickstrap
 
 If it's not suitable for you, see the tool's [main page](https://github.com/ev3dev/brickstrap).
 
-#### 6. Create system image
+### 6. Create system image
 
 This is a two-step process. First, you need to create .tar archive with the image content with `brickstrap`. Next, you'll use `brickstrap` to convert the archive to an .img file. You can perform the following commands in any directory that you don't mind to put files into:
 
